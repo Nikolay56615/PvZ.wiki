@@ -2,7 +2,10 @@
 
 Калибровка датчика влажности `HW390` запускается только в первые 5 секунд после включения устройства.
 
-Если нажать кнопку `USER`, устройство переходит в режим калибровки.  
+Если нажать кнопку `USER`, устройство переходит в режим калибровки. 
+ 
+<img width="163" height="377" alt="image" src="https://github.com/user-attachments/assets/8e9c6fbf-7f21-4b4f-9137-a98583408aba" />
+
 Если кнопку не нажимать, устройство запускается в обычном режиме и использует значения из `FLASH`.
 
 ---
@@ -28,8 +31,11 @@
 Пример лога:
 
 Sensor Node firmware starting...
+
 You can start HW390 calibration - Press USER button! (5000 ms)
+
 Without HW390 calibration
+
 [HW390] Values: min-wet=1518  max-dry=2707
 
 
@@ -57,6 +63,9 @@ max(dry) = 2707
 
 min(wet) — значение датчика во влажной почве;
 max(dry) — значение датчика в сухой почве.
+
+<img width="960" height="1080" alt="image" src="https://github.com/user-attachments/assets/537ff5da-6a06-4a64-84c9-dc3cb0647a6f" />
+
 
 **Важно**
 После калибровки устройство само перезагружается.
