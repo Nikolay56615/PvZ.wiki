@@ -27,7 +27,6 @@
 
 Пример лога:
 
-```text
 Sensor Node firmware starting...
 You can start HW390 calibration - Press USER button! (5000 ms)
 Without HW390 calibration
