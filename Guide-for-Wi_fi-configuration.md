@@ -23,9 +23,11 @@ Wi‑Fi password
 ESP 30 секунд пробует подключиться, потом сама открывает окно сайта.
 
 Пример конфиг файла
+
 <img width="811" height="259" alt="image" src="https://github.com/user-attachments/assets/c13eeae8-562e-4d45-a938-e71a67c38aa6" />
 
 Вид страницы
+
 <img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/edca59c1-fe41-42f9-8364-7afb018aeb49" />
 
 Также возможна тестовая проверка пинга и статуса
